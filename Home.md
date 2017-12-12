@@ -30,6 +30,7 @@ Beim Booten, beim Anmelden und Abmelden werden jweils alls Skripte im jeweiligen
 
 *  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-auth
 *  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-auth/issues
+
 Dieses Paket ermöglicht die Anmeldung auf den Clients gegen den LDAP Server auf dem Schulserver. 
 *  Bei der Anmeldung wird (mit pam_mkhome) ein Homeverzeichnis aus der Vorlage in ''/etc/skel'' erzeugt. Der Pfad des Homeverzeichnisses entspricht dem im LDAP hinterlegten Wert. 
 *  Die Benutzer administrator und pgmadmin des LDAP erhalten über sudo administrative Rechte auf dem Client.
@@ -39,53 +40,38 @@ Dieses Paket ermöglicht die Anmeldung auf den Clients gegen den LDAP Server auf
 
 ## linuxmuster-client-shares
 
-
 *  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-shares
-
 *  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-shares/issues
 
-
-
-
 *  Mountet die SAMBA-shares vom Musterlösungsserver mit pam_mount
-
 *  Das Home auf dem Server wird in Unterverzeichnis im lokales Benutzerhome (auf dem Client) gemountet
-
 *  Das Tauschverzeichns des Server wird nach /home/share auf dem Client gemountet
 
-[Details zum Paket linuxmuster-client-shares](linuxmuster-client-shares)
+[Details zum Paket linuxmuster-client-shares](https://github.com/linuxmuster/linuxmuster-client-shares/wiki)
 
 ## linuxmuster-client-profile
 
-
 *  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-profile
-
 *  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-profile/issues
 
 
-
 *  Standardeinstellungen werden von "linuxadmin" übernommen (statt /etc/skel)
-
 *  Benutzerspezifische Einstellungen für einzelne Programme können auf dem Server hinterlegt werden
 
-[Details zum Paket linuxmuster-client-profile](linuxmuster-client-profile)
+[Details zum Paket linuxmuster-client-profile](https://github.com/linuxmuster/linuxmuster-client-profile/wiki)
 
 ## linuxmuster-client-extras
 
-
 *  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-extras
-
 *  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-extras/issues
 
 
 
 *  Bringt zusätzliche Scripte mit, die beim Login eines users mit userrechten ablaufen
-
 *  Per Konfiguration mit einem Link, können diese scripte aktiviert werden
-
 *  Eigene Scripte können auch aktiviert werden
 
-[Details zum Paket linuxmuster-client-extras](linuxmuster-client-extras)
+[Details zum Paket linuxmuster-client-extras](https://github.com/linuxmuster/linuxmuster-client-extras/wiki)
 
 
 ## linuxmuster-client-sudoers
@@ -96,60 +82,42 @@ Dieses Paket ermöglicht die Anmeldung auf den Clients gegen den LDAP Server auf
 
 
 *  Datei in ''/etc/sudoers.d'' usern sudo-Rechte zu geben.
-[Details zum Paket linuxmuster-client-sudoers](entwicklung/linuxclient/sudoers)
+[Details zum Paket linuxmuster-client-sudoers](https://github.com/linuxmuster/linuxmuster-client-sudoers/wiki)
 
 ## leoclient
 
-Mittlerweile gibt es den komfortableren und flexibleren leoclient2, der verschiedene VMs managen kann (siehe unten).
-
-
-*  Paket-Repository: https://github.com/linuxmuster/leoclient
-
-*  Issue-Tracker: https://github.com/linuxmuster/leoclient/issues
-
-
-
-*  Zusätzliche Programme, die einen virtuellen Windows XP Client mit VirtualBox ermöglichen
-
-[Details zum Paket leoclient](leoclient)
-
+Mittlerweile gibt es den komfortableren und flexibleren leoclient2, der verschiedene VMs managen kann.
 
 ## leoclient2
 
-
 *  Paket-Repository: https://github.com/linuxmuster/leoclient2
-
 *  Zusätzliche Programme, die virtuelle Maschinen (verschiedene Linux- oder/und Windows-Betriebssysteme) mit VirtualBox bereitstellen
 
-[Details zum Paket leoclient2](leoclient2)
+[Details zum Paket leoclient2](https://github.com/linuxmuster/leoclient2/wiki)
+
+## linuxmuster-client-veracrypt
+
+(war früher: linuxmuster-client-truecrypt)
+
+*  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-veracrypt
+*  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-veracrypt/issues
 
 
-## linuxmuster-client-truecrypt
+*  Lädt das offizielle VeraCrypt herunter und installiert es.
+*  Jeder User in der Gruppe plugdev kann wegen sudoers Eintrag VeraCrypt benutzen
 
-
-*  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-truecrypt
-
-*  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-truecrypt/issues
-
-
-
-*  Lädt das offizielle Truecrypt herunter und installiert es.
-
-*  Jeder User in der Gruppe plugdev kann wegen sudoers Eintrag TrueCrypt benutzen
-
-[Details zum Paket linuxmuster-client-truecrypt](linuxmuster-client-truecrypt)
+[Details zum Paket linuxmuster-client-veracrypt](https://github.com/linuxmuster/linuxmuster-client-veracrypt/wiki)
 
 ## linuxmuster-client-tor-browser-bundle
 
 
 *  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-tor-browser-bundle
-
 *  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-tor-browser-bundle/issues
 
 
 Dieses Paket macht es möglich TOR (The Onion Router) zur Anonymisierung zu benutzen.
 
-[Details zum Paket linuxmuster-client-tor-browser-bundle](linuxmuster-client-tor-browser-bundle)
+[Details zum Paket linuxmuster-client-tor-browser-bundle](https://github.com/linuxmuster/linuxmuster-client-tor-browser-bundle/wiki)
 
 
 
