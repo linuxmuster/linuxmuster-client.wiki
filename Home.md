@@ -28,23 +28,14 @@ Beim Booten, beim Anmelden und Abmelden werden jweils alls Skripte im jeweiligen
 
 ## linuxmuster-client-auth
 
-
 *  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-auth
-
 *  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-auth/issues
-
 Dieses Paket ermöglicht die Anmeldung auf den Clients gegen den LDAP Server auf dem Schulserver. 
- 
-
 *  Bei der Anmeldung wird (mit pam_mkhome) ein Homeverzeichnis aus der Vorlage in ''/etc/skel'' erzeugt. Der Pfad des Homeverzeichnisses entspricht dem im LDAP hinterlegten Wert. 
-
 *  Die Benutzer administrator und pgmadmin des LDAP erhalten über sudo administrative Rechte auf dem Client.
-
 *  Die IP Adresse des LDAP Servers sowie die Basdn wird standardmäßig beim booten aus dem DNS des Netzes abgeleitet und in die Konfiguration gepatcht. Dieses Verhalten kann in der Konfigurationsdatei abgestellt werden. Zuständig hierfür ist der Upstart Job ''linuxmuster-client-auth''
 
-[Details zum Paket linuxmuster-client-auth](linuxmuster-client-auth)
-
-
+[Details zum Paket linuxmuster-client-auth](https://github.com/linuxmuster/linuxmuster-client-auth/wiki)
 
 ## linuxmuster-client-shares
 
