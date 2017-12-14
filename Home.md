@@ -14,9 +14,9 @@ Die Einbindung eines Linux-Clients in linuxmuster.net wird durch drei Pakete rea
 * linuxmuster-client-shares 
 * linuxmuster-client-profile
 
-Die Konfiguration spezifischer Pakete erfolgt wenn nötig im Verzeichnis `/etc/linuxmuster-client/<paketname>/`, im Verzeichnis `/etc/linuxmuster-client/` befinden sich Konfgurationsdateien und Verzeichnisse, die von allen Paketen genutzt werden. Die Verzeichnisstruktur ''/etc/linuxmuster-client'' wird vom Paket ''linuxmuster-client-auth'' angelegt, da dieses eine notwendige Abhängigkeit für die weiteren Pakete darstellt.
+Die Konfiguration spezifischer Pakete erfolgt wenn nötig im Verzeichnis `/etc/linuxmuster-client/<paketname>/`, im Verzeichnis `/etc/linuxmuster-client/` befinden sich Konfgurationsdateien und Verzeichnisse, die von allen Paketen genutzt werden. Die Verzeichnisstruktur `/etc/linuxmuster-client` wird vom Paket `linuxmuster-client-auth` angelegt, da dieses eine notwendige Abhängigkeit für die weiteren Pakete darstellt.
 
-Um weiteren Komponenten die Ausführung eigener Konfigurationsskripte zu ermöglichen, legt das  Paket ''linuxmuster-client-auth'' außerden die folgenden Verzeichnisse an:
+Um weiteren Komponenten die Ausführung eigener Konfigurationsskripte zu ermöglichen, legt das  Paket `linuxmuster-client-auth` außerden die folgenden Verzeichnisse an:
 
 *  /etc/linuxmuster-client/boot.d
 *  /etc/linuxmuster-client/pre-mount.d
@@ -24,7 +24,7 @@ Um weiteren Komponenten die Ausführung eigener Konfigurationsskripte zu ermögl
 *  /etc/linuxmuster-client/pre-umount.d
 *  /etc/linuxmuster-client/post-umount.d
 
-Beim Booten, beim Anmelden und Abmelden werden jweils alls Skripte im jeweiligen Verzeichnis abgearbeitet, gesteuert wir dies durch das Mount-Skript im Paket ''linuxmuster-client-shares''. \\
+Beim Booten, beim Anmelden und Abmelden werden jweils alls Skripte im jeweiligen Verzeichnis abgearbeitet, gesteuert wir dies durch das Mount-Skript im Paket `linuxmuster-client-shares`.
 
 ## linuxmuster-client-auth
 
@@ -32,9 +32,9 @@ Beim Booten, beim Anmelden und Abmelden werden jweils alls Skripte im jeweiligen
 *  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-auth/issues
 
 Dieses Paket ermöglicht die Anmeldung auf den Clients gegen den LDAP Server auf dem Schulserver. 
-*  Bei der Anmeldung wird (mit pam_mkhome) ein Homeverzeichnis aus der Vorlage in ''/etc/skel'' erzeugt. Der Pfad des Homeverzeichnisses entspricht dem im LDAP hinterlegten Wert. 
+*  Bei der Anmeldung wird (mit pam_mkhome) ein Homeverzeichnis aus der Vorlage in `/etc/skel` erzeugt. Der Pfad des Homeverzeichnisses entspricht dem im LDAP hinterlegten Wert. 
 *  Die Benutzer administrator und pgmadmin des LDAP erhalten über sudo administrative Rechte auf dem Client.
-*  Die IP Adresse des LDAP Servers sowie die Basdn wird standardmäßig beim booten aus dem DNS des Netzes abgeleitet und in die Konfiguration gepatcht. Dieses Verhalten kann in der Konfigurationsdatei abgestellt werden. Zuständig hierfür ist der Upstart Job ''linuxmuster-client-auth''
+*  Die IP Adresse des LDAP Servers sowie die Basdn wird standardmäßig beim booten aus dem DNS des Netzes abgeleitet und in die Konfiguration gepatcht. Dieses Verhalten kann in der Konfigurationsdatei abgestellt werden. Zuständig hierfür ist der Upstart Job `linuxmuster-client-auth`
 
 [Details zum Paket linuxmuster-client-auth](https://github.com/linuxmuster/linuxmuster-client-auth/wiki)
 
@@ -65,8 +65,6 @@ Dieses Paket ermöglicht die Anmeldung auf den Clients gegen den LDAP Server auf
 *  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-extras
 *  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-extras/issues
 
-
-
 *  Bringt zusätzliche Scripte mit, die beim Login eines users mit userrechten ablaufen
 *  Per Konfiguration mit einem Link, können diese scripte aktiviert werden
 *  Eigene Scripte können auch aktiviert werden
@@ -76,12 +74,9 @@ Dieses Paket ermöglicht die Anmeldung auf den Clients gegen den LDAP Server auf
 
 ## linuxmuster-client-sudoers
 
-
 *  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-sudoers
+*  Datei in `/etc/sudoers.d` usern sudo-Rechte zu geben.
 
-
-
-*  Datei in ''/etc/sudoers.d'' usern sudo-Rechte zu geben.
 [Details zum Paket linuxmuster-client-sudoers](https://github.com/linuxmuster/linuxmuster-client-sudoers/wiki)
 
 ## leoclient
@@ -113,7 +108,6 @@ Mittlerweile gibt es den komfortableren und flexibleren leoclient2, der verschie
 
 *  Paket-Repository: https://github.com/linuxmuster/linuxmuster-client-tor-browser-bundle
 *  Issue-Tracker: https://github.com/linuxmuster/linuxmuster-client-tor-browser-bundle/issues
-
 
 Dieses Paket macht es möglich TOR (The Onion Router) zur Anonymisierung zu benutzen.
 
