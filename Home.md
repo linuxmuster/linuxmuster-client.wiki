@@ -14,7 +14,7 @@ Die Einbindung eines Linux-Clients in linuxmuster.net wird durch drei Pakete rea
 * linuxmuster-client-shares 
 * linuxmuster-client-profile
 
-Die Konfiguration spezifischer Pakete erfolgt wenn nötig im Verzeichnis ''/etc/linuxmuster-client/`<paketname>`/'', im Verzeichnis ''/etc/linuxmuster-client/'' befinden sich Konfgurationsdateien und Verzeichnisse, die von allen Paketen genutzt werden. Die Verzeichnisstruktur ''/etc/linuxmuster-client'' wird vom Paket ''linuxmuster-client-auth'' angelegt, da dieses eine notwendige Abhängigkeit für die weiteren Pakete darstellt.
+Die Konfiguration spezifischer Pakete erfolgt wenn nötig im Verzeichnis `/etc/linuxmuster-client/<paketname>/`, im Verzeichnis `/etc/linuxmuster-client/` befinden sich Konfgurationsdateien und Verzeichnisse, die von allen Paketen genutzt werden. Die Verzeichnisstruktur ''/etc/linuxmuster-client'' wird vom Paket ''linuxmuster-client-auth'' angelegt, da dieses eine notwendige Abhängigkeit für die weiteren Pakete darstellt.
 
 Um weiteren Komponenten die Ausführung eigener Konfigurationsskripte zu ermöglichen, legt das  Paket ''linuxmuster-client-auth'' außerden die folgenden Verzeichnisse an:
 
